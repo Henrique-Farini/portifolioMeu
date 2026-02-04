@@ -1,0 +1,352 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Trajetória Profissional de Henrique Farini Ferreira">
+    <title>Trajetória | Henrique Farini Ferreira</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    
+    <nav class="nav" id="nav">
+        <div class="nav__container">
+            <a href="index.html" class="nav__logo">
+                <span class="nav__logo-initial">HF</span>
+            </a>
+            
+            <div class="nav__menu" id="nav-menu">
+                <ul class="nav__list">
+                    <li class="nav__item"><a href="index.html#home" class="nav__link">Início</a></li>
+                    <li class="nav__item"><a href="index.html#sobre" class="nav__link">Sobre</a></li>
+                    <li class="nav__item"><a href="historia.html" class="nav__link">História</a></li>
+                    <li class="nav__item"><a href="trajetoria.html" class="nav__link active">Trajetória</a></li>
+                    <li class="nav__item"><a href="index.html#habilidades" class="nav__link">Habilidades</a></li>
+                    <li class="nav__item"><a href="index.html#projetos" class="nav__link">Projetos</a></li>
+                    <li class="nav__item"><a href="index.html#contato" class="nav__link">Contato</a></li>
+                </ul>
+            </div>
+            
+            <div class="nav__toggle" id="nav-toggle">
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+        </div>
+    </nav>
+
+    <section class="page-hero">
+        <div class="container">
+            <div class="page-hero__content">
+                <span class="page-hero__label">Minha evolução</span>
+                <h1 class="page-hero__title">Trajetória Profissional</h1>
+                <p class="page-hero__description">
+                    Uma linha do tempo interativa da minha carreira em tecnologia
+                </p>
+            </div>
+        </div>
+    </section>
+
+    <section class="trajetoria-page">
+        <div class="container">
+            
+            <div class="timeline-interactive">
+                
+                <div class="timeline-item" data-year="2024">
+                    <div class="timeline-item__marker">
+                        <div class="timeline-item__dot"></div>
+                        <div class="timeline-item__line"></div>
+                    </div>
+                    
+                    <div class="timeline-item__content">
+                        <div class="timeline-card">
+                            <div class="timeline-card__header">
+                                <span class="timeline-card__year">2025 - Presente</span>
+                                <span class="timeline-card__badge timeline-card__badge--active">Atual</span>
+                            </div>
+                            
+                            <h3 class="timeline-card__title">
+                                Jovem Aprendiz - Infraestrutura & Redes
+                            </h3>
+                            
+                            <div class="timeline-card__company">
+                                <span class="timeline-card__icon"></span>
+                                <div>
+                                    <strong>WT (Infraestrutura e Redes)</strong>
+                                    <p> CPFL via bolsa SENAI</p>
+                                </div>
+                            </div>
+                            
+                            <div class="timeline-card__summary">
+                                <p>
+                                    Atuação focada em infraestrutura de TI e gerenciamento de redes, 
+                                    trabalhando com tecnologias enterprise e aprendendo na prática 
+                                    sobre sistemas críticos de produção.
+                                </p>
+                            </div>
+                            
+                            <button class="timeline-card__toggle" onclick="toggleDetails(this)">
+                                <span class="toggle-text">Ver mais detalhes</span>
+                                <svg width="20" height="20" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="2">
+                                    <path d="M5 7.5L10 12.5L15 7.5"/>
+                                </svg>
+                            </button>
+                            
+                            <div class="timeline-card__details">
+                                <h4>Responsabilidades & Aprendizados:</h4>
+                                <ul>
+                                    <li>
+                                        <strong>Radmin:</strong> Administração remota de sistemas, 
+                                        gerenciamento de acessos e suporte técnico
+                                    </li>
+                                    <li>
+                                        <strong>Oracle:</strong> Trabalho com banco de dados Oracle, 
+                                        queries SQL e manutenção de sistemas
+                                    </li>
+                                    <li>
+                                        <strong>Mikrotik:</strong> Configuração de roteadores, 
+                                        gerenciamento de redes e troubleshooting
+                                    </li>
+                                    <li>
+                                        <strong>Infraestrutura:</strong> Manutenção de servidores, 
+                                        backup de dados e monitoramento de sistemas
+                                    </li>
+                                    <li>
+                                        <strong>Redes:</strong> Configuração de switches, VLANs, 
+                                        diagnóstico de problemas de conectividade
+                                    </li>
+                                </ul>
+                                
+                                <h4>Competências Desenvolvidas:</h4>
+                                <div class="skills-developed">
+                                    <span>Troubleshooting</span>
+                                    <span>Trabalho sob Pressão</span>
+                                    <span>Documentação Técnica</span>
+                                    <span>Gestão de Tempo</span>
+                                    <span>Comunicação Técnica</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="timeline-item" data-year="2023">
+                    <div class="timeline-item__marker">
+                        <div class="timeline-item__dot"></div>
+                        <div class="timeline-item__line"></div>
+                    </div>
+                    
+                    <div class="timeline-item__content">
+                        <div class="timeline-card">
+                            <div class="timeline-card__header">
+                                <span class="timeline-card__year">2025 - Presente</span>
+                                <span class="timeline-card__badge">Em Andamento</span>
+                            </div>
+                            
+                            <h3 class="timeline-card__title">
+                                Desenvolvimento de Sistemas
+                            </h3>
+                            
+                            <div class="timeline-card__company">
+                                <span class="timeline-card__icon"></span>
+                                <div>
+                                    <strong>SENAI</strong>
+                                    <p>Formação técnica profissionalizante</p>
+                                </div>
+                            </div>
+                            
+                            <div class="timeline-card__summary">
+                                <p>
+                                    Curso técnico focado em desenvolvimento de software, lógica de 
+                                    programação, banco de dados e metodologias ágeis.
+                                </p>
+                            </div>
+                            
+                            <button class="timeline-card__toggle" onclick="toggleDetails(this)">
+                                <span class="toggle-text">Ver mais detalhes</span>
+                                <svg width="20" height="20" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="2">
+                                    <path d="M5 7.5L10 12.5L15 7.5"/>
+                                </svg>
+                            </button>
+                            
+                            <div class="timeline-card__details">
+                                <h4>Disciplinas e Conhecimentos:</h4>
+                                <ul>
+                                    <li>Lógica de Programação e Algoritmos</li>
+                                    <li>Desenvolvimento Web (HTML, CSS, JavaScript, PHP)</li>
+                                    <li>Programação Orientada a Objetos (Java)</li>
+                                    <li>Banco de Dados SQL</li>
+                                    <li>Metodologias Ágeis (Scrum, Kanban)</li>
+                                    <li>Versionamento de Código (Git)</li>
+                                </ul>
+                                
+                                <h4>Projetos Desenvolvidos:</h4>
+                                <ul>
+                                    <li>Sistemas web básicos com HTML/CSS/JS</li>
+                                    <li>Aplicações console em Java</li>
+                                    <li>Modelagem e implementação de bancos de dados</li>
+                                </ul>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="timeline-item" data-year="2022">
+                    <div class="timeline-item__marker">
+                        <div class="timeline-item__dot"></div>
+                        <div class="timeline-item__line"></div>
+                    </div>
+                    
+                    <div class="timeline-item__content">
+                        <div class="timeline-card">
+                            <div class="timeline-card__header">
+                                <span class="timeline-card__year">2019 - Presente</span>
+                                <span class="timeline-card__badge">3º Ano</span>
+                            </div>
+                            
+                            <h3 class="timeline-card__title">
+                                Ensino Médio
+                            </h3>
+                            
+                            <div class="timeline-card__company">
+                                <span class="timeline-card__icon"></span>
+                                <div>
+                                    <strong>SESI</strong>
+                                    <p>Formação de base acadêmica</p>
+                                </div>
+                            </div>
+                            
+                            <div class="timeline-card__summary">
+                                <p>
+                                    Formação acadêmica tradicional complementando os estudos técnicos, 
+                                    desenvolvendo pensamento crítico e habilidades essenciais.
+                                </p>
+                            </div>
+                            
+                            <button class="timeline-card__toggle" onclick="toggleDetails(this)">
+                                <span class="toggle-text">Ver mais detalhes</span>
+                                <svg width="20" height="20" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="2">
+                                    <path d="M5 7.5L10 12.5L15 7.5"/>
+                                </svg>
+                            </button>
+                            
+                            <div class="timeline-card__details">
+                                <h4>Destaques:</h4>
+                                <ul>
+                                    <li>Equilíbrio entre formação técnica e acadêmica</li>
+                                    <li>Desenvolvimento de habilidades de pesquisa</li>
+                                    <li>Participação em projetos interdisciplinares</li>
+                                    <li>Preparação para vestibulares e ENEM</li>
+                                </ul>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="timeline-item" data-year="2023">
+                    <div class="timeline-item__marker">
+                        <div class="timeline-item__dot"></div>
+                        <div class="timeline-item__line"></div>
+                    </div>
+                    
+                    <div class="timeline-item__content">
+                        <div class="timeline-card">
+                            <div class="timeline-card__header">
+                                <span class="timeline-card__year">2023 - Presente</span>
+                                <span class="timeline-card__badge timeline-card__badge--study">Estudo Contínuo</span>
+                            </div>
+                            
+                            <h3 class="timeline-card__title">
+                                Especialização em Inteligência Artificial
+                            </h3>
+                            
+                            <div class="timeline-card__company">
+                                <span class="timeline-card__icon"></span>
+                                <div>
+                                    <strong>Diversos Cursos e Certificações</strong>
+                                    <p>Estudo autodidata e cursos online</p>
+                                </div>
+                            </div>
+                            
+                            <div class="timeline-card__summary">
+                                <p>
+                                    Dedicação ao aprendizado de Inteligência Artificial através de cursos 
+                                    especializados, experimentações práticas e acompanhamento de tendências 
+                                    da área.
+                                </p>
+                            </div>
+                            
+                            <button class="timeline-card__toggle" onclick="toggleDetails(this)">
+                                <span class="toggle-text">Ver mais detalhes</span>
+                                <svg width="20" height="20" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="2">
+                                    <path d="M5 7.5L10 12.5L15 7.5"/>
+                                </svg>
+                            </button>
+                            
+                            <div class="timeline-card__details">
+                                <h4>Áreas de Estudo:</h4>
+                                <ul>
+                                    <li>Fundamentos de Machine Learning</li>
+                                    <li>Redes Neurais e Deep Learning</li>
+                                    <li>IA Generativa e Large Language Models</li>
+                                    <li>Processamento de Linguagem Natural</li>
+                                    <li>Computer Vision</li>
+                                    <li>Ética em IA</li>
+                                </ul>
+                                
+                                <h4>Objetivo:</h4>
+                                <p>
+                                    Construir uma base sólida em IA para futura especialização em 
+                                    Engenharia de Software com foco em sistemas inteligentes.
+                                </p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="timeline-item timeline-item--future" data-year="futuro">
+                    <div class="timeline-item__marker">
+                        <div class="timeline-item__dot timeline-item__dot--future"></div>
+                    </div>
+                    
+                    <div class="timeline-item__content">
+                        <div class="timeline-card timeline-card--future">
+                            <h3 class="timeline-card__title">O Futuro Aguarda</h3>
+                            <p>
+                                Próximos passos: Engenharia de Software e especialização em IA. 
+                                A jornada está apenas começando.
+                            </p>
+                        </div>
+                    </div>
+                </div>
+                
+            </div>
+        </div>
+    </section>
+
+    <footer class="footer">
+        <div class="container">
+            <div class="footer__content">
+                <div class="footer__text">
+                    <p>Desenvolvido com dedicação por Henrique Farini Ferreira</p>
+                    <p class="footer__copy">&copy; 2026 • Todos os direitos reservados</p>
+                </div>
+                <div class="footer__links">
+                    <a href="historia.html">História</a>
+                    <a href="trajetoria.html">Trajetória</a>
+                    <a href="index.html#habilidades">Habilidades</a>
+                    <a href="index.html#contato">Contato</a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <button class="scroll-top" id="scroll-top" aria-label="Voltar ao topo">
+        <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+            <path d="M12 19V5M5 12l7-7 7 7"/>
+        </svg>
+    </button>
+
+    <script src="script.js"></script>
+</body>
+</html>
